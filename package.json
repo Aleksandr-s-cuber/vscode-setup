@@ -11,7 +11,7 @@
     "url": "git+ssh://git@github.com/Aleksandr-s-cuber/vscode-setup.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "Коньков Александр",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
